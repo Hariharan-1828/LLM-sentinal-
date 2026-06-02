@@ -100,7 +100,7 @@ st.session_state.response = response
 st.session_state.expected = expected
 st.session_state.context = context
 
-if st.button("🔍 Score Answer (Run 5-Layer Pipeline)", type="primary", use_container_width=True):
+if st.button("🔍 Score Answer (Run 9-Layer Pipeline)", type="primary", use_container_width=True):
     if not prompt.strip() or not response.strip():
         st.error("Please fill in the Customer Ticket and AI Model Response to evaluate.")
     else:
