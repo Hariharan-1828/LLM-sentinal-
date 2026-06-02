@@ -2679,7 +2679,6 @@ function loadPreset(key) {
   lr.value = data.response;
   le.value = data.expected;
   lc.value = data.context;
-  showToast(`Loaded preset scenario.`);
   lp.focus();
 }
 
