@@ -3353,6 +3353,7 @@ textarea {
 
 /* Toast refinements – make sure #toast works */
 #toast {
+  display: none !important;
   position: fixed;
   bottom: 24px;
   right: 24px;

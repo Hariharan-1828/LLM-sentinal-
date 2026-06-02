@@ -365,10 +365,8 @@ function showView(viewName) {
 
 
 function showToast(message) {
-  toast.textContent = message;
-  toast.classList.add("show");
-  window.clearTimeout(showToast.timer);
-  showToast.timer = window.setTimeout(() => toast.classList.remove("show"), 3200);
+  // Toast notifications disabled
+  return;
 }
 
 function matchesSearch(row, term) {
