@@ -1,0 +1,9 @@
+.env
+backend/state.json
+backend/sentinel.db
+backend/sentinel.db-*
+backend/sentinel_tmp_probe.db*
+probe*.db*
+backend/__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
