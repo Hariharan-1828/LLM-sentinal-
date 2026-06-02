@@ -5224,3 +5224,26 @@ body.dark-theme .chart-bar-container {
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.01);
 }
+
+/* Custom Light Mode Overrides for Mockups and Terminal Animations */
+body.light-theme .ticket-result-card {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.03) !important;
+}
+
+body.light-theme .ticket-result-card strong {
+  color: #0f172a !important;
+}
+
+body.light-theme .ticket-result-card::before {
+  color: #475569 !important;
+}
+
+body.light-theme .term-reason {
+  color: #be123c !important;
+}
+
+body.light-theme .term-reason::before {
+  color: #be123c !important;
+}
