@@ -14,23 +14,27 @@ st.set_page_config(page_title="LLM Sentinel Pro Demo", page_icon="🛡️", layo
 st.markdown("""
     <style>
     .main {
-        background-color: #05020c;
-        color: #ffffff;
+        background-color: #f8fafc;
+        color: #0f172a;
     }
     h1 {
         font-family: 'Outfit', sans-serif;
         font-weight: 700;
         letter-spacing: -0.5px;
-        background: linear-gradient(135deg, #d8b4fe 0%, #a855f7 100%);
+        background: linear-gradient(135deg, #4f46e5 0%, #818cf8 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
     }
     .metric-card {
-        background: rgba(255, 255, 255, 0.02);
-        border: 1px solid rgba(255, 255, 255, 0.08);
+        background: #ffffff;
+        border: 1px solid rgba(15, 23, 42, 0.08);
         border-radius: 12px;
         padding: 16px;
         text-align: center;
+        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+    }
+    div[data-testid="stMarkdownContainer"] p {
+        color: #475569;
     }
     </style>
 """, unsafe_allow_html=True)
